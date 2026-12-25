@@ -36,3 +36,7 @@ __pycache__/
 Thumbs.db
 .idea/
 .vscode/
+
+# Downloaded MURE release files
+/release-assets/
+/evidence/

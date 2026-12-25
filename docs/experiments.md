@@ -8,8 +8,15 @@ Use the repository root as your working directory. Run the preparation step once
 
 - The repository includes both tester snapshots, the archived experiment and analysis scripts, input checksums, the main schedule and public results.
 - `python run.py check` verifies the public records offline. It does not run a model.
-- The original four trained models and twelve generation-0 mutant archives are necessary to repeat the historical comparison with the same inputs. A download of MNIST alone cannot reconstruct those bytes. Fresh training is possible as a separate experiment.
+- The [separate release](artifacts.md) provides the original four trained models, twelve generation-0 mutant archives and recorded predicted classes. Fresh training is possible as a separate experiment.
 - Only load files from a trusted source. Upstream mutation code deserializes Python pickle data from archives. Checksums establish file identity relative to a trusted manifest. They do not make arbitrary model files safe.
+
+For any saved-input batch, first install the corresponding release files and download MNIST. For only the 1% studies, replace `inputs` with `02` or `03` to fetch a smaller subset. The [artifact guide](artifacts.md) covers offline installation.
+
+```bash
+python scripts/fetch_mnist.py
+python scripts/artifacts.py inputs --download
+```
 
 ## Local input layout
 
@@ -33,6 +40,16 @@ local-inputs/
 A local `training.json` next to each model is required only when using the new-training option. The [02 manifest](../configs/02_initial/setup_manifest.json) covers the four 1% archives. The [04 manifest](../configs/04_extended/setup_manifest.json) covers all twelve. Stage 03 uses only the FCNN 1% archive for seed 42.
 
 `run.py prepare` verifies the MNIST file and implementation hashes before copying. For historical inputs it also verifies the model and archive digests, and checks the batch metadata in each `generation.json`. It refuses an existing output path. Add `--check-only` to any preparation command to run the same preflight without copying. Keep local runs under the ignored `work/` directory and avoid committing logs or models.
+
+## 01 · Test the saved RQ2 grid
+
+```bash
+python run.py prepare 01 --saved --inputs local-inputs --output work/01-saved
+python work/01-saved/run_grid.py --saved
+python work/01-saved/run_grid.py --saved --execute
+```
+
+The second command verifies all four models, twelve archives and MNIST before previewing 72 tests with no training or generation. The last command executes the paired tests in new processes. Results go to `work/01-saved/local_results.csv`. Only run the last command if you intend to retime inference. This wrapper never replaces old test results.
 
 ## 01 · Generate a fresh RQ2 grid
 
@@ -94,14 +111,16 @@ python run.py prepare 04 --inputs work/01 --output work/fresh04 --new-inputs
 
 This mode checks the new training and generation metadata and the actual input bytes. It writes a new manifest inside the output directory. Published manifests and archived results remain unchanged. Hardware and library versions can change the trained parameters, which mutants pass filtering and the resulting timing. Keep independent experiments separate.
 
-## Optional checks with complete local evidence
+## Optional checks with local runner output
+
+For the **deduplicated release** use `python scripts/check_predictions.py` as described in [the artifact guide](artifacts.md). The following commands instead expect separate directories in the original runners’ layout.
 
 With NumPy installed and the corresponding original result directories available locally, these commands rebuild the published [fingerprints](evidence.md#what-the-fingerprints-cover). Substitute the directories holding each batch’s `results/`. Batch 04 also needs `run_status.json` and either per-run NPZs or its hash-indexed `predictions/` directory.
 
 ```bash
-python scripts/fingerprints.py 02 evidence/02
-python scripts/fingerprints.py 03 evidence/03
-python scripts/fingerprints.py 04 evidence/04
+python scripts/fingerprints.py 02 work/02
+python scripts/fingerprints.py 03 work/03/diagnostic
+python scripts/fingerprints.py 04 work/04
 ```
 
 Specify `--export new.csv` to create fingerprints for a new batch without comparing them with the historical fingerprints. The script refuses to overwrite an existing export. Only use trusted local archives.

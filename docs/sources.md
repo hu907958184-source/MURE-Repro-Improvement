@@ -22,8 +22,10 @@
 
 The [results](results/) contain only local measurements, selected run records and derived checks. The two charts are the original experiment charts. No figure from the paper, course manuscript or third-party trial is included. ChatGPT assisted with experiment scripting, verification, documentation and repository preparation.
 
+The tagged experiment assets use the exact checkpoint and archive hashes in the [input manifest](../configs/04_extended/setup_manifest.json). They are independent of the upstream authors’ own models and results. The [installer](../scripts/artifacts.py) and [prediction comparison](../scripts/check_predictions.py) were added after measurement. The source snapshots and recorded timing rows are unchanged.
+
 ## Reuse boundaries
 
 The upstream project provides [CC0 1.0 Universal](https://github.com/ali-ghanbari/mure/blob/d11affaa708aef867d8b7a8dfc99999d807909e9/LICENSE). Its [original license text](../sources/CC0-1.0.txt) is retained verbatim. The upstream dedication covers the authors’ contributions. This repository does not apply a new blanket license to local code, measurements, figures or documentation. Consult the rights holders for reuse beyond applicable permissions.
 
-The original paper, linked artifacts, MNIST and third-party libraries retain their respective terms. The repository distributes no MNIST images, trained weights or serialized mutant archives. Cite the primary paper and the relevant artifacts when reporting a comparison. For these local results, also identify the batch, baseline and Git revision used.
+The original paper, linked artifacts, MNIST and third-party libraries retain their respective terms. The [separate project release](artifacts.md) provides locally trained weights, generated mutants, predicted classes and saved probability digests. These files remain subject to applicable rights. No raw MNIST images or ground-truth label files are redistributed. Cite the primary paper and the relevant artifacts when reporting a comparison. For these local results, also identify the batch, baseline and Git revision used.

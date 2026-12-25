@@ -4,9 +4,18 @@
 
 We reproduce the MNIST part of RQ2 in [Ghanbari et al., *Provably Lossless Acceleration of DNN Mutation Testing via Memoization* (ISSTA 2026)](https://doi.org/10.1145/3832252). We then compare Vanilla, Original MURE and Adaptive MURE on FCNN and LeNet-5. The [authors’ implementation](https://github.com/ali-ghanbari/mure/tree/d11affaa708aef867d8b7a8dfc99999d807909e9) and [replication package](https://doi.org/10.5281/zenodo.21447443) are upstream resources. All timings below come from our own experiments.
 
-[Results](#results-at-a-glance) · [Setup](#1-set-up-the-environment) · [Smoke test](#2-data-and-smoke-test) · [Experiments](#3-run-the-experiments) · [Outputs](#4-expected-outputs-and-runtime) · [Sources](docs/sources.md) · [Batch index](#experiment-index)
+[Release assets](https://github.com/hu907958184-source/MURE-Repro-Improvement/releases/tag/experiment-evidence-v1) · [Download guide](docs/artifacts.md) · [Results](#results-at-a-glance) · [Setup](#1-set-up-the-environment) · [Smoke test](#2-data-and-smoke-test) · [Experiments](#3-run-the-experiments) · [Outputs](#4-expected-outputs-and-runtime) · [Sources](docs/sources.md) · [Batch index](#experiment-index)
 
 **Quick check** · From the repository root, run `python run.py check` with Python 3.9 or newer. This uses only the standard library and requires no training data. For an explanation of the checks, see [the evidence guide](docs/evidence.md).
+
+**Release access** · Use the [current main branch](https://github.com/hu907958184-source/MURE-Repro-Improvement/tree/main) for the commands below. [Experiment evidence v1](https://github.com/hu907958184-source/MURE-Repro-Improvement/releases/tag/experiment-evidence-v1) targets the earlier results snapshot `71590bc`. Its automatic source ZIP predates the new verification scripts. If the release is still pending or an asset is unavailable, `python run.py check` works offline.
+
+**Check the original class arrays** · Once the assets are public, install NumPy and follow the [prediction guide](docs/artifacts.md) to compare all 228 executions by mutant ID. This download is 20.48 MB. No model training, inference or dataset download is needed.
+
+```bash
+python scripts/artifacts.py predictions --download
+python scripts/check_predictions.py
+```
 
 ## Results at a glance
 
@@ -31,7 +40,7 @@ For each pair we calculate `100 × (1 − test time / baseline time)` before ave
 
 **Output agreement.** The [main audit](docs/results/04_extended/validation.json) recorded zero class differences across 142,560,000 comparisons and zero disagreements in 14,256 probability-array hash comparisons. It also found identical killed-mutant sets and mutation scores. Both MURE variants were compared with Vanilla on 2,376 mutants × 10,000 test images × 3 rounds. The same images occur repeatedly.
 
-**中文速读** · 运行 `python run.py check` 即可离线核对公开记录。01 是原论文部分复现，02 是独立的早期 1% 对照，03 是两个手选分组的诊断，04 是正式的 108 次计时。四批数据分别统计。完整复跑需要另备可信的模型与变异体存档。
+**中文速读** · 运行 `python run.py check` 即可离线核对公开记录。01 是原论文部分复现，02 是独立的早期 1% 对照，03 是两个手选分组的诊断，04 是正式的 108 次计时。四批数据分别统计。[发布附件](docs/artifacts.md)提供原始模型、变异体存档和全部有效执行的类别预测数组。
 
 ## 1. Set up the environment
 
@@ -56,7 +65,7 @@ On a compatible POSIX system, create the environment with `python3.9 -m venv .ve
 
 ## 2. Data and smoke test
 
-The [public checks](scripts/verify.py) verify file integrity, compare retained log entries and output fingerprints, reconstruct paired savings and inspect all four batches separately. A successful check prints the six adaptive comparisons and ends with `PASS`. This checks published evidence. Recomputing the individual predictions requires the original arrays or new inference.
+The [public checks](scripts/verify.py) verify file integrity, compare retained log entries and output fingerprints, reconstruct paired savings and inspect all four batches separately. A successful check prints the six adaptive comparisons and ends with `PASS`. For an independent comparison of individual class labels, use [the separate prediction package](docs/artifacts.md).
 
 For a data-dependent smoke test, download [Keras MNIST](https://keras.io/api/datasets/mnist/) and preview the workload without training. The downloader verifies size and SHA-256, and reuses an existing matching file.
 
@@ -70,9 +79,11 @@ The preview lists counts of **4 training jobs, 12 generation jobs and 72 test ex
 
 ## 3. Run the experiments
 
-For the **main comparison with the original inputs**, place the trusted data, model files and generation records in the layout in [the reproduction guide](docs/experiments.md). In this example the input root is `local-inputs`. The download alone provides only MNIST. Missing or changed files stop the preparation step.
+For the **main comparison with the original inputs**, fetch the verified Keras data and the six [input archives](docs/artifacts.md). They supply four saved models and twelve sets of mutants. Missing or changed files stop preparation. Use trusted files only because the upstream tester loads pickle data.
 
 ```bash
+python scripts/fetch_mnist.py
+python scripts/artifacts.py inputs --download
 python run.py prepare 04 --inputs local-inputs --output work/04 --check-only
 python run.py prepare 04 --inputs local-inputs --output work/04
 python work/04/index_inputs.py
@@ -81,7 +92,7 @@ python work/04/analyze.py
 python work/04/sensitivity.py
 ```
 
-The [recorded schedule](configs/04_extended/schedule.json) rotates method order over three rounds. Run the scripts sequentially, without `-O`. The [full run guide](docs/experiments.md) provides separate commands for fresh training, the early comparison and the forced-route diagnostic. A fresh training run produces independent measurements. Exact historical weights, mutant archives, raw predictions and private logs are outside this public repository.
+The [recorded schedule](configs/04_extended/schedule.json) rotates method order over three rounds. Run the scripts sequentially, without `-O`. The [full run guide](docs/experiments.md) provides separate commands for fresh training, the early comparison and the forced-route diagnostic. A fresh training run produces independent measurements. The original RQ2 grid can also be tested with [saved weights and mutants](docs/experiments.md). Full floating-point probability matrices were never retained.
 
 ## 4. Expected outputs and runtime
 
@@ -101,7 +112,8 @@ The main series took about 3 h 17 min of measured test time. The 5 h 35 min star
 | Path | Contents |
 |---|---|
 | [run.py](run.py) · [requirements.txt](requirements.txt) | Offline checks, version report and workspace preparation |
-| [configs/](configs/) | Input manifests and the 108-entry schedule |
+| [configs/](configs/) | Input manifests, [release checksums](configs/release.csv) and the 108-entry schedule |
+| [docs/artifacts.md](docs/artifacts.md) | How to download, verify and use the original checkpoints, mutants and predicted classes |
 | [sources/original/](sources/original/) | Seven files from the authors’ source tree |
 | [sources/adaptive/](sources/adaptive/) | Experimental variant with cache selection and timing instrumentation |
 | [scripts/](scripts/) | Experiment runners, analysis, verification and input preparation |

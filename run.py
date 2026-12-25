@@ -53,6 +53,8 @@ def plan(args):
     require(not target.exists(), "Choose a new output directory. Existing paths are never reused.")
     require(not args.new_inputs or batch in ("02", "04"),
             "--new-inputs only applies to 02 and 04 with fresh outputs of 01.")
+    require(not args.saved or batch == "01", "--saved is for batch 01 only")
+    input_folder = "results" if args.saved else "inputs"
     base = "02" if batch in ("02", "03") else "04"
     cfg = read(config(base))
     payload = {}
@@ -80,7 +82,7 @@ def plan(args):
                 add(ROOT / rel, Path("official/src") / original.relative_to("original"), checksum)
         else:
             add(ROOT / rel, work / rel, checksum)
-    if batch == "01":
+    if batch == "01" and not args.saved:
         return payload, None
     if batch == "04":
         add(config("04").with_name("schedule.json"), "schedule.json")
@@ -94,7 +96,7 @@ def plan(args):
         ratio_dir = prefix / "generation_00" / f"ratio_{round(item['ratio'] * 100):02}"
         saved = src / "results"
         record = saved / ratio_dir / "generation.json"
-        add(record, work / "inputs" / ratio_dir / "generation.json")
+        add(record, work / input_folder / ratio_dir / "generation.json")
         generation = read(record)
         if args.new_inputs:
             train = read(saved / prefix / "training.json")
@@ -111,7 +113,7 @@ def plan(args):
                 f"Inconsistent generation record {ratio_dir}")
         for field, rel in (("model_file", prefix / "model.keras"),
                            ("archive", ratio_dir / "mutants.tar.gz")):
-            item[field] = add(saved / rel, work / "inputs" / rel, item[field]["sha256"])
+            item[field] = add(saved / rel, work / input_folder / rel, item[field]["sha256"])
     if args.new_inputs:
         cfg.pop("created_utc", None)
         cfg["note"] = "New local training and generation. Independent of archived measurements."
@@ -146,6 +148,8 @@ def main():
     stage.add_argument("--inputs", type=Path, required=True, help="root with data/ and, for 02-04, results/")
     stage.add_argument("--output", type=Path, required=True, help="a directory that does not yet exist")
     stage.add_argument("--check-only", action="store_true", help="verify inputs without copying")
+    stage.add_argument("--saved", action="store_true",
+                       help="01 only, prepare the recorded models and mutants for testing without training")
     stage.add_argument("--new-inputs", action="store_true",
                        help="02/04 only, use trusted new training records produced by 01")
     args = parser.parse_args()
