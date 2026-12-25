@@ -8,9 +8,9 @@ We reproduce the MNIST part of RQ2 in [Ghanbari et al., *Provably Lossless Accel
 
 **Quick check** · From the repository root, run `python run.py check` with Python 3.9 or newer. This uses only the standard library and requires no training data. For an explanation of the checks, see [the evidence guide](docs/evidence.md).
 
-**Release access** · Use the [current main branch](https://github.com/hu907958184-source/MURE-Repro-Improvement/tree/main) for the commands below. [Experiment evidence v1](https://github.com/hu907958184-source/MURE-Repro-Improvement/releases/tag/experiment-evidence-v1) targets the earlier results snapshot `71590bc`. Its automatic source ZIP predates the new verification scripts. If the release is still pending or an asset is unavailable, `python run.py check` works offline.
+**Release access** · Use the [current main branch](https://github.com/hu907958184-source/MURE-Repro-Improvement/tree/main) for the commands below. [Experiment evidence v1](https://github.com/hu907958184-source/MURE-Repro-Improvement/releases/tag/experiment-evidence-v1) targets the earlier results snapshot `71590bc`. Its automatic source ZIP predates the new verification scripts. All nine release files are public. The six input ZIPs contain the models and mutant archives. The remaining files are the prediction ZIP, the file inventory and the checksum list.
 
-**Check the original class arrays** · Once the assets are public, install NumPy and follow the [prediction guide](docs/artifacts.md) to compare all 228 executions by mutant ID. This download is 20.48 MB. No model training, inference or dataset download is needed.
+**Check the original class arrays** · Install NumPy and follow the [prediction guide](docs/artifacts.md) to compare all 228 executions by mutant ID. This download is 20.48 MB. No model training, inference or dataset download is needed.
 
 ```bash
 python scripts/artifacts.py predictions --download
@@ -117,7 +117,7 @@ The main series took about 3 h 17 min of measured test time. The 5 h 35 min star
 | [sources/original/](sources/original/) | Seven files from the authors’ source tree |
 | [sources/adaptive/](sources/adaptive/) | Experimental variant with cache selection and timing instrumentation |
 | [scripts/](scripts/) | Experiment runners, analysis, verification and input preparation |
-| [docs/results/](docs/results/) | Four separate result sets, selected log records and figures |
+| [docs/results/](docs/results/) | Four experiment batches, selected logs and figures, plus a separate Mac trial |
 | [docs/sources.md](docs/sources.md) · [sources/CC0-1.0.txt](sources/CC0-1.0.txt) | Provenance, upstream license and reuse boundaries |
 | [SHA256SUMS](SHA256SUMS) | SHA-256 checksums for the other tracked files |
 
@@ -127,3 +127,15 @@ The main series took about 3 h 17 min of measured test time. The 5 h 35 min star
 2. [02 · Initial comparison](docs/results/02_initial/) — separate three-method 1% experiment and [runtime chart](docs/results/02_initial/runtimes.png).
 3. [03 · Group diagnostic](docs/results/03_groups/) — two selected FCNN groups, full versus cached execution.
 4. [04 · Main experiment](docs/results/04_extended/) — three methods at all three ratios, [prediction checks](docs/results/04_extended/prediction_checks.csv) and [first-round sensitivity](docs/results/04_extended/sensitivity.csv).
+
+### Preliminary Mac trial
+
+The [Mac trial log](docs/results/06_preliminary_mac/Mac_Trial_Results.csv) covers one FCNN on MNIST at 5% with seed 42. Each method ran once on the same 160 mutants.
+
+| Method | Time (s) | Group (0,) · 158 mutants | Group (1,) · 2 mutants |
+|---|---:|---|---|
+| Vanilla | 26.205 | Full | Full |
+| Original MURE (all groups cached) | 27.164 | Cache | Cache |
+| Adaptive MURE | 26.303 | Full | Cache |
+
+The trial illustrates which route the rule selected. We excluded these three timings from batches 01 to 04, the 228 archived executions and all reported averages. Batch 03 compares both routes on two different groups.
