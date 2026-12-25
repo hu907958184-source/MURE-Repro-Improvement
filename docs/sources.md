@@ -22,7 +22,11 @@
 
 The [results](results/) contain only local measurements, selected run records and derived checks. The two charts are the original experiment charts. No figure from the paper, course manuscript or third-party trial is included. ChatGPT assisted with experiment scripting, verification, documentation and repository preparation.
 
-The tagged experiment assets use the exact checkpoint and archive hashes in the [input manifest](../configs/04_extended/setup_manifest.json). They are independent of the upstream authors’ own models and results. The [installer](../scripts/artifacts.py) and [prediction comparison](../scripts/check_predictions.py) were added after measurement. The source snapshots and recorded timing rows are unchanged.
+The tagged experiment assets use the exact checkpoint and archive hashes in the [input manifest](../configs/04_extended/setup_manifest.json). They are independent of the upstream authors’ own models and results. The [installer](../scripts/artifacts.py) and [prediction comparison](../scripts/check_predictions.py) were added after measurement. The recorded timings and model inputs are unchanged.
+
+### Source versions
+
+We removed ten comment lines from the adaptive tester after the experiments. Its executable code is unchanged. The [02](../configs/02_initial/setup_manifest.json) and [04](../configs/04_extended/setup_manifest.json) setup manifests now identify the file used for new runs. Historical run records retain the SHA-256 of the [tester used for measurement](https://github.com/hu907958184-source/MURE-Repro-Improvement/blob/5915670c2938853ff458ed5d17101e2571d9ecbb/sources/adaptive/mt/memo/memoized_mutation_testing.py).
 
 ## Reuse boundaries
 

@@ -4,7 +4,7 @@
 
 **Source and data versions.** The [`experiment-evidence-v1` release](https://github.com/hu907958184-source/MURE-Repro-Improvement/releases/tag/experiment-evidence-v1) targets the original [results commit `71590bc`](https://github.com/hu907958184-source/MURE-Repro-Improvement/commit/71590bccd3d412ce1dbaf6b611ffc8610c4eae5c). Its automatic source archives predate these installation and verification tools. Use the [main branch](https://github.com/hu907958184-source/MURE-Repro-Improvement/tree/main) for code and run commands from its project root.
 
-**Availability.** Publication is pending until all nine files appear on the public release page. Until then, `python run.py check` runs offline. If you already have the ZIPs, use the manual instructions below. The prepared assets include seven ZIPs totaling **418,065,603 bytes** plus two text manifests. If you only want to check predictions, download just the 20.48 MB prediction archive.
+**Availability.** All nine files are public under [Experiment evidence v1](https://github.com/hu907958184-source/MURE-Repro-Improvement/releases/tag/experiment-evidence-v1). The seven ZIPs total **418,065,603 bytes**. The other two files are `MURE-files.csv` and `MURE-SHA256SUMS.txt`. You can check the published summaries offline with `python run.py check` without downloading the archives. If you only want to check predictions, download just the 20.48 MB prediction archive.
 
 ## 1. Check all recorded predictions
 
