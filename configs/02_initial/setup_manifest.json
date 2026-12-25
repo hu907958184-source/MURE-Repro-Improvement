@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-12-07T15:51:37.892482+00:00",
+  "dataset": {
+    "sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+    "bytes": 11490434
+  },
+  "original_memo_source": {
+    "sha256": "a8f3bc0b532cc4c72555ebcbc4d54a1f17d19bf40d4d0eb2e8bed492e3888839"
+  },
+  "adaptive_memo_source": {
+    "sha256": "2fe82bc64ece2f2ff6fcb8839b59cd471fe6c49230f655dacf45e4cb468479bc",
+    "bytes": 10789
+  },
+  "inputs": [
+    {
+      "model": "fcnn-mnist",
+      "seed": 42,
+      "ratio": 0.01,
+      "mutants": 160,
+      "model_file": {
+        "sha256": "01083a6e83dfa18048d8cda620a887fb5103e7f932b24ac3a1fbcdd7359f4f6d",
+        "bytes": 575736
+      },
+      "archive": {
+        "sha256": "bac5667a40d57fc22812c20cc0a885d9470a8f0462a07949b7afe12565de4215",
+        "bytes": 26941694
+      }
+    },
+    {
+      "model": "fcnn-mnist",
+      "seed": 43,
+      "ratio": 0.01,
+      "mutants": 160,
+      "model_file": {
+        "sha256": "51166b74aef7fc01ec3b0f9809a7324bb4e71ff907a3ea79b938539b2b161917",
+        "bytes": 575736
+      },
+      "archive": {
+        "sha256": "c7fe8e840b73357bd39799de2c9c5460f666583c4ceddfb9770e35e555880038",
+        "bytes": 26933524
+      }
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 42,
+      "ratio": 0.01,
+      "mutants": 236,
+      "model_file": {
+        "sha256": "6d8f91aad5d12252e37d991305a9404c52958ea4c09894d29ea2eca2bb11a776",
+        "bytes": 584712
+      },
+      "archive": {
+        "sha256": "069587a6c98cac1e18a92408adebba800c81188a4b0a3ad4a297fe3857047be8",
+        "bytes": 39272320
+      }
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 43,
+      "ratio": 0.01,
+      "mutants": 236,
+      "model_file": {
+        "sha256": "021b585dc85f3b47bb5b336febc64caf96af34f46cf4458d9e3faa6d4d6627f1",
+        "bytes": 584712
+      },
+      "archive": {
+        "sha256": "6bc3c1a4d3b185664861e867ef0129c4315a49e9b0672f09b6506d3287885c51",
+        "bytes": 39231997
+      }
+    }
+  ],
+  "note": "Copies of existing inputs; originals were not modified."
+}

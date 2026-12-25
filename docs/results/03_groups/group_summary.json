@@ -1,0 +1,51 @@
+{
+  "design": "FCNN + MNIST, seed 42, 1% mutant archive. Two selected groups; full and cached routes measured in fresh processes, three repetitions each.",
+  "run_count": 12,
+  "groups": [
+    {
+      "boundary": 0,
+      "mutants": 72,
+      "automatic_route": "full",
+      "full_mean_s": 17.750043333333334,
+      "cache_mean_s": 17.455864333333334,
+      "full_values_s": [
+        17.812915,
+        17.843872,
+        17.593343
+      ],
+      "cache_values_s": [
+        17.356131,
+        17.612505,
+        17.398957
+      ],
+      "mean_full_minus_cache_s": 0.2941790000000009,
+      "prediction_comparisons": 2160000,
+      "class_mismatches": 0
+    },
+    {
+      "boundary": 2,
+      "mutants": 44,
+      "automatic_route": "cache",
+      "full_mean_s": 10.783736666666666,
+      "cache_mean_s": 10.003148333333334,
+      "full_values_s": [
+        10.643201,
+        10.939519,
+        10.76849
+      ],
+      "cache_values_s": [
+        9.867878,
+        9.961994,
+        10.179573
+      ],
+      "mean_full_minus_cache_s": 0.7805883333333336,
+      "prediction_comparisons": 1320000,
+      "class_mismatches": 0
+    }
+  ],
+  "prediction_comparisons": 3480000,
+  "class_mismatches": 0,
+  "same_scores_and_killed_ids": true,
+  "timing_scope": "Cache preparation, group execution, prediction capture; excludes model/data loading, tester initialization, file opening and result saving.",
+  "note": "Separate diagnostic; timings are not additive components of the 36 main runs. Repeated comparisons are not unique test cases."
+}

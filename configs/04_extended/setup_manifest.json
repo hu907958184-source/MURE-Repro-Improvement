@@ -1,0 +1,217 @@
+{
+  "dataset": {
+    "sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+    "bytes": 11490434
+  },
+  "original_memo_source": {
+    "sha256": "a8f3bc0b532cc4c72555ebcbc4d54a1f17d19bf40d4d0eb2e8bed492e3888839"
+  },
+  "adaptive_memo_source": {
+    "sha256": "2fe82bc64ece2f2ff6fcb8839b59cd471fe6c49230f655dacf45e4cb468479bc",
+    "bytes": 10789
+  },
+  "inputs": [
+    {
+      "model": "fcnn-mnist",
+      "seed": 42,
+      "ratio": 0.01,
+      "mutants": 160,
+      "model_file": {
+        "sha256": "01083a6e83dfa18048d8cda620a887fb5103e7f932b24ac3a1fbcdd7359f4f6d",
+        "bytes": 575736
+      },
+      "archive": {
+        "sha256": "bac5667a40d57fc22812c20cc0a885d9470a8f0462a07949b7afe12565de4215",
+        "bytes": 26941694
+      },
+      "archive_path": "inputs/fcnn-mnist/seed_42/generation_00/ratio_01/mutants.tar.gz"
+    },
+    {
+      "model": "fcnn-mnist",
+      "seed": 42,
+      "ratio": 0.03,
+      "mutants": 160,
+      "model_file": {
+        "sha256": "01083a6e83dfa18048d8cda620a887fb5103e7f932b24ac3a1fbcdd7359f4f6d",
+        "bytes": 575736
+      },
+      "archive": {
+        "sha256": "a89f3c69be669b0f002bd4419d72a46b06e022011b7ec6c9a08d40353b84d7cc",
+        "bytes": 26885094
+      },
+      "archive_path": "inputs/fcnn-mnist/seed_42/generation_00/ratio_03/mutants.tar.gz"
+    },
+    {
+      "model": "fcnn-mnist",
+      "seed": 42,
+      "ratio": 0.05,
+      "mutants": 160,
+      "model_file": {
+        "sha256": "01083a6e83dfa18048d8cda620a887fb5103e7f932b24ac3a1fbcdd7359f4f6d",
+        "bytes": 575736
+      },
+      "archive": {
+        "sha256": "33964160203dabf05b9ff2c727feab5c9288701de5e319d295f0477a82e17274",
+        "bytes": 26671628
+      },
+      "archive_path": "inputs/fcnn-mnist/seed_42/generation_00/ratio_05/mutants.tar.gz"
+    },
+    {
+      "model": "fcnn-mnist",
+      "seed": 43,
+      "ratio": 0.01,
+      "mutants": 160,
+      "model_file": {
+        "sha256": "51166b74aef7fc01ec3b0f9809a7324bb4e71ff907a3ea79b938539b2b161917",
+        "bytes": 575736
+      },
+      "archive": {
+        "sha256": "c7fe8e840b73357bd39799de2c9c5460f666583c4ceddfb9770e35e555880038",
+        "bytes": 26933524
+      },
+      "archive_path": "inputs/fcnn-mnist/seed_43/generation_00/ratio_01/mutants.tar.gz"
+    },
+    {
+      "model": "fcnn-mnist",
+      "seed": 43,
+      "ratio": 0.03,
+      "mutants": 160,
+      "model_file": {
+        "sha256": "51166b74aef7fc01ec3b0f9809a7324bb4e71ff907a3ea79b938539b2b161917",
+        "bytes": 575736
+      },
+      "archive": {
+        "sha256": "147e772b667516c237f8fe8cadd43a4324fa58435a358bc85fd6e33fed67109e",
+        "bytes": 26850046
+      },
+      "archive_path": "inputs/fcnn-mnist/seed_43/generation_00/ratio_03/mutants.tar.gz"
+    },
+    {
+      "model": "fcnn-mnist",
+      "seed": 43,
+      "ratio": 0.05,
+      "mutants": 160,
+      "model_file": {
+        "sha256": "51166b74aef7fc01ec3b0f9809a7324bb4e71ff907a3ea79b938539b2b161917",
+        "bytes": 575736
+      },
+      "archive": {
+        "sha256": "c502a1e8dca8f5b6fa665c2734e93014cf27ee83909cc0bcb6099e20a4d76394",
+        "bytes": 26660294
+      },
+      "archive_path": "inputs/fcnn-mnist/seed_43/generation_00/ratio_05/mutants.tar.gz"
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 42,
+      "ratio": 0.01,
+      "mutants": 236,
+      "model_file": {
+        "sha256": "6d8f91aad5d12252e37d991305a9404c52958ea4c09894d29ea2eca2bb11a776",
+        "bytes": 584712
+      },
+      "archive": {
+        "sha256": "069587a6c98cac1e18a92408adebba800c81188a4b0a3ad4a297fe3857047be8",
+        "bytes": 39272320
+      },
+      "archive_path": "inputs/lenet5-mnist/seed_42/generation_00/ratio_01/mutants.tar.gz"
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 42,
+      "ratio": 0.03,
+      "mutants": 236,
+      "model_file": {
+        "sha256": "6d8f91aad5d12252e37d991305a9404c52958ea4c09894d29ea2eca2bb11a776",
+        "bytes": 584712
+      },
+      "archive": {
+        "sha256": "1b220955579ef72311eb25ca84ee6f8ea91878dc9761c55b6afb8356af32968d",
+        "bytes": 39130349
+      },
+      "archive_path": "inputs/lenet5-mnist/seed_42/generation_00/ratio_03/mutants.tar.gz"
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 42,
+      "ratio": 0.05,
+      "mutants": 236,
+      "model_file": {
+        "sha256": "6d8f91aad5d12252e37d991305a9404c52958ea4c09894d29ea2eca2bb11a776",
+        "bytes": 584712
+      },
+      "archive": {
+        "sha256": "faf76ebd50cebe318a115d708a6a371e327bb7978cd23777213db86245ee5f8a",
+        "bytes": 38952154
+      },
+      "archive_path": "inputs/lenet5-mnist/seed_42/generation_00/ratio_05/mutants.tar.gz"
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 43,
+      "ratio": 0.01,
+      "mutants": 236,
+      "model_file": {
+        "sha256": "021b585dc85f3b47bb5b336febc64caf96af34f46cf4458d9e3faa6d4d6627f1",
+        "bytes": 584712
+      },
+      "archive": {
+        "sha256": "6bc3c1a4d3b185664861e867ef0129c4315a49e9b0672f09b6506d3287885c51",
+        "bytes": 39231997
+      },
+      "archive_path": "inputs/lenet5-mnist/seed_43/generation_00/ratio_01/mutants.tar.gz"
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 43,
+      "ratio": 0.03,
+      "mutants": 236,
+      "model_file": {
+        "sha256": "021b585dc85f3b47bb5b336febc64caf96af34f46cf4458d9e3faa6d4d6627f1",
+        "bytes": 584712
+      },
+      "archive": {
+        "sha256": "538d2153c54a5f7e241dc0ecb861131a61fd733a012cae4ce1055c3f49168c49",
+        "bytes": 39091302
+      },
+      "archive_path": "inputs/lenet5-mnist/seed_43/generation_00/ratio_03/mutants.tar.gz"
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 43,
+      "ratio": 0.05,
+      "mutants": 236,
+      "model_file": {
+        "sha256": "021b585dc85f3b47bb5b336febc64caf96af34f46cf4458d9e3faa6d4d6627f1",
+        "bytes": 584712
+      },
+      "archive": {
+        "sha256": "cafb7612da5e121af84da454aa869fcf8e6a7a0d1f004a6d9b95b36f18a6031b",
+        "bytes": 38938732
+      },
+      "archive_path": "inputs/lenet5-mnist/seed_43/generation_00/ratio_05/mutants.tar.gz"
+    }
+  ],
+  "original_source": {
+    "repository": "https://github.com/ali-ghanbari/mure",
+    "commit": "d11affaa708aef867d8b7a8dfc99999d807909e9",
+    "downloaded_from": "https://codeload.github.com/ali-ghanbari/mure/zip/refs/heads/main",
+    "retrieved_at": "2026-11-17T07:20:29.164Z"
+  },
+  "sources": {
+    "sources/adaptive/main.py": "bbf8dcb7752c2e1eed429d61294141c974e734c3583e3eaf40991dabc1bbc81a",
+    "sources/adaptive/mg/ho_mutant_generation.py": "6904b73ab0a9459e5a22f1051f3141df55ec7cb6d71d0ed089a47035b6a13f81",
+    "sources/adaptive/mg/mutant_generator.py": "0ecc787efb1300455f14f59466da74f1cbf7e16c78c49fb5ba85e8ea743a7b2b",
+    "sources/adaptive/mg/util.py": "92ff1d2a14ac70d689871cca2564879836058ee660bb218f26f1213eebc52015",
+    "sources/adaptive/mt/mutation_testing.py": "a8597aa6fc8d31f0d915a5a79d69c46219e22d2ac7578488d127affff6da75c6",
+    "sources/adaptive/mt/memo/memoized_mutation_testing.py": "2fe82bc64ece2f2ff6fcb8839b59cd471fe6c49230f655dacf45e4cb468479bc",
+    "sources/adaptive/mt/vanilla/vanilla_mutation_testing.py": "a131c64b1471d4f998e3bcfb9600e5b92f81d8fb79f712a263db8403e0fdaaeb",
+    "sources/original/main.py": "bbf8dcb7752c2e1eed429d61294141c974e734c3583e3eaf40991dabc1bbc81a",
+    "sources/original/mg/ho_mutant_generation.py": "6904b73ab0a9459e5a22f1051f3141df55ec7cb6d71d0ed089a47035b6a13f81",
+    "sources/original/mg/mutant_generator.py": "0ecc787efb1300455f14f59466da74f1cbf7e16c78c49fb5ba85e8ea743a7b2b",
+    "sources/original/mg/util.py": "92ff1d2a14ac70d689871cca2564879836058ee660bb218f26f1213eebc52015",
+    "sources/original/mt/mutation_testing.py": "a8597aa6fc8d31f0d915a5a79d69c46219e22d2ac7578488d127affff6da75c6",
+    "sources/original/mt/memo/memoized_mutation_testing.py": "a8f3bc0b532cc4c72555ebcbc4d54a1f17d19bf40d4d0eb2e8bed492e3888839",
+    "sources/original/mt/vanilla/vanilla_mutation_testing.py": "a131c64b1471d4f998e3bcfb9600e5b92f81d8fb79f712a263db8403e0fdaaeb"
+  }
+}

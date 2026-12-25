@@ -1,0 +1,7 @@
+model,ratio,paired_runs,mean_individual_paired_gain_pct
+fcnn-mnist,0.01,6,5.345964195063008
+fcnn-mnist,0.03,6,1.3706551746064888
+fcnn-mnist,0.05,6,-0.041617073540201055
+lenet5-mnist,0.01,6,60.49575652889307
+lenet5-mnist,0.03,6,51.100940995830975
+lenet5-mnist,0.05,6,41.707889994161064

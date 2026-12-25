@@ -1,0 +1,41 @@
+{
+  "recovery": [
+    {
+      "backup": "excluded/interrupt_01",
+      "time": "2026-12-14T11:37:03.724119+00:00",
+      "reason": "A suspension was captured inside the 12th measurement at mutant 125 (7093.14 s total). The process for run 13 subsequently stopped at 54/160. The complete 10-12 triple is preserved separately and repeated in its scheduled order. Runs 1-9 are retained, and run 13 is restarted from its beginning.",
+      "rerun": [
+        "lenet5-mnist_42_05_r1_adaptive",
+        "lenet5-mnist_42_05_r1_vanilla",
+        "lenet5-mnist_42_05_r1_mure",
+        "fcnn-mnist_42_01_r1_vanilla"
+      ]
+    }
+  ],
+  "excluded_results": [
+    {
+      "model": "lenet5-mnist",
+      "seed": 42,
+      "ratio": 0.05,
+      "repeat": 1,
+      "method": "adaptive",
+      "seconds": 101.9499541
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 42,
+      "ratio": 0.05,
+      "repeat": 1,
+      "method": "mure",
+      "seconds": 7093.1437768
+    },
+    {
+      "model": "lenet5-mnist",
+      "seed": 42,
+      "ratio": 0.05,
+      "repeat": 1,
+      "method": "vanilla",
+      "seconds": 173.1332758
+    }
+  ]
+}

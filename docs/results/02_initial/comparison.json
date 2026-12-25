@@ -1,0 +1,81 @@
+{
+  "runs": 36,
+  "paired_comparisons": 24,
+  "total_predicted_class_comparisons": 47520000,
+  "class_differences": 0,
+  "all_killed_ids_equal": true,
+  "all_scores_equal": true,
+  "all_input_hashes_equal": true,
+  "timing": [
+    {
+      "model": "fcnn-mnist",
+      "method": "vanilla",
+      "runs": 6,
+      "seconds_mean": 38.01932106666666,
+      "seconds_sd": 1.6417816224166952,
+      "seconds_min": 36.8202579,
+      "seconds_max": 40.9208857,
+      "gain_vs_vanilla_paired_mean_pct": 0.0
+    },
+    {
+      "model": "fcnn-mnist",
+      "method": "mure",
+      "runs": 6,
+      "seconds_mean": 37.169739183333334,
+      "seconds_sd": 1.4200072147447773,
+      "seconds_min": 35.2710871,
+      "seconds_max": 39.0595505,
+      "gain_vs_vanilla_paired_mean_pct": 2.1611994636711604
+    },
+    {
+      "model": "fcnn-mnist",
+      "method": "adaptive",
+      "runs": 6,
+      "seconds_mean": 36.98526606666667,
+      "seconds_sd": 1.544117190293313,
+      "seconds_min": 35.4640428,
+      "seconds_max": 39.7131647,
+      "gain_vs_vanilla_paired_mean_pct": 2.6946624898611553
+    },
+    {
+      "model": "lenet5-mnist",
+      "method": "vanilla",
+      "runs": 6,
+      "seconds_mean": 182.65564799999999,
+      "seconds_sd": 8.061606042496459,
+      "seconds_min": 177.6325684,
+      "seconds_max": 198.8016951,
+      "gain_vs_vanilla_paired_mean_pct": 0.0
+    },
+    {
+      "model": "lenet5-mnist",
+      "method": "mure",
+      "runs": 6,
+      "seconds_mean": 66.89451825,
+      "seconds_sd": 1.9346031357116031,
+      "seconds_min": 64.61431950000001,
+      "seconds_max": 69.19759,
+      "gain_vs_vanilla_paired_mean_pct": 63.323005990339055
+    },
+    {
+      "model": "lenet5-mnist",
+      "method": "adaptive",
+      "runs": 6,
+      "seconds_mean": 66.25752845,
+      "seconds_sd": 1.8060490825435391,
+      "seconds_min": 63.893473099999994,
+      "seconds_max": 68.7633115,
+      "gain_vs_vanilla_paired_mean_pct": 63.67028927563654
+    }
+  ],
+  "adaptive_vs_mure_mean_pct": {
+    "fcnn-mnist": 0.48787069358683605,
+    "lenet5-mnist": 0.9465275016851808
+  },
+  "definitions": {
+    "gain_vs_vanilla_paired_mean_pct": "Mean of (vanilla - method) / vanilla * 100 per matched seed and repeat.",
+    "adaptive_gain_vs_mure_pct": "(original Mure - adaptive Mure) / original Mure * 100 per matched seed and repeat.",
+    "seconds": "Tester initialization, grouping, execution and prediction capture; model/data loading and result saving excluded.",
+    "replication_unit": "Two trained seeds, one mutant archive per seed, three time repetitions; repetitions are not independent trainings."
+  }
+}

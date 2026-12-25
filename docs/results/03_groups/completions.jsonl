@@ -1,0 +1,12 @@
+{"log":"boundary0_cache_repeat1.log","completion":{"boundary":[0],"mutants":72,"forced_route":"cache","automatic_route":"full","repeat":1,"group_total_seconds":17.356131}}
+{"log":"boundary0_cache_repeat2.log","completion":{"boundary":[0],"mutants":72,"forced_route":"cache","automatic_route":"full","repeat":2,"group_total_seconds":17.612505}}
+{"log":"boundary0_cache_repeat3.log","completion":{"boundary":[0],"mutants":72,"forced_route":"cache","automatic_route":"full","repeat":3,"group_total_seconds":17.398957}}
+{"log":"boundary0_full_repeat1.log","completion":{"boundary":[0],"mutants":72,"forced_route":"full","automatic_route":"full","repeat":1,"group_total_seconds":17.812915}}
+{"log":"boundary0_full_repeat2.log","completion":{"boundary":[0],"mutants":72,"forced_route":"full","automatic_route":"full","repeat":2,"group_total_seconds":17.843872}}
+{"log":"boundary0_full_repeat3.log","completion":{"boundary":[0],"mutants":72,"forced_route":"full","automatic_route":"full","repeat":3,"group_total_seconds":17.593343}}
+{"log":"boundary2_cache_repeat1.log","completion":{"boundary":[2],"mutants":44,"forced_route":"cache","automatic_route":"cache","repeat":1,"group_total_seconds":9.867878}}
+{"log":"boundary2_cache_repeat2.log","completion":{"boundary":[2],"mutants":44,"forced_route":"cache","automatic_route":"cache","repeat":2,"group_total_seconds":9.961994}}
+{"log":"boundary2_cache_repeat3.log","completion":{"boundary":[2],"mutants":44,"forced_route":"cache","automatic_route":"cache","repeat":3,"group_total_seconds":10.179573}}
+{"log":"boundary2_full_repeat1.log","completion":{"boundary":[2],"mutants":44,"forced_route":"full","automatic_route":"cache","repeat":1,"group_total_seconds":10.643201}}
+{"log":"boundary2_full_repeat2.log","completion":{"boundary":[2],"mutants":44,"forced_route":"full","automatic_route":"cache","repeat":2,"group_total_seconds":10.939519}}
+{"log":"boundary2_full_repeat3.log","completion":{"boundary":[2],"mutants":44,"forced_route":"full","automatic_route":"cache","repeat":3,"group_total_seconds":10.76849}}

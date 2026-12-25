@@ -1,0 +1,974 @@
+[
+  {
+    "key": "fcnn-mnist_42_05_r1_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_42_05_r1_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_42_05_r1_mure",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 1,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_43_01_r1_mure",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 1,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_43_01_r1_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_43_01_r1_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_43_03_r1_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_43_03_r1_mure",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 1,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_43_03_r1_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_42_05_r1_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_42_05_r1_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_42_05_r1_mure",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 1,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_42_01_r1_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_42_01_r1_mure",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 1,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_42_01_r1_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_43_03_r1_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_43_03_r1_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_43_03_r1_mure",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 1,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_43_05_r1_mure",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 1,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_43_05_r1_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_43_05_r1_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_42_01_r1_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_42_01_r1_mure",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 1,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_42_01_r1_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_42_03_r1_mure",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 1,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_42_03_r1_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_42_03_r1_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_43_05_r1_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_43_05_r1_mure",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 1,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_43_05_r1_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_43_01_r1_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_43_01_r1_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_43_01_r1_mure",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 1,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_42_03_r1_mure",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 1,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_42_03_r1_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 1,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_42_03_r1_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 1,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_42_01_r2_mure",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 2,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_42_01_r2_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_42_01_r2_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_43_03_r2_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_43_03_r2_mure",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 2,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_43_03_r2_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_43_05_r2_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_43_05_r2_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_43_05_r2_mure",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 2,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_42_01_r2_mure",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 2,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_42_01_r2_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_42_01_r2_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_42_03_r2_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_42_03_r2_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_42_03_r2_mure",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 2,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_43_05_r2_mure",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 2,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_43_05_r2_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_43_05_r2_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_43_01_r2_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_43_01_r2_mure",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 2,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_43_01_r2_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_42_03_r2_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_42_03_r2_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_42_03_r2_mure",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 2,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_42_05_r2_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_42_05_r2_mure",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 2,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_42_05_r2_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_43_01_r2_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_43_01_r2_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_43_01_r2_mure",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 2,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_43_03_r2_mure",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 2,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_43_03_r2_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_43_03_r2_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_42_05_r2_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 2,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_42_05_r2_mure",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 2,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_42_05_r2_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 2,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_42_03_r3_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_42_03_r3_mure",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 3,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_42_03_r3_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_43_05_r3_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_43_05_r3_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_43_05_r3_mure",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 3,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_43_01_r3_mure",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 3,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_43_01_r3_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_43_01_r3_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_42_03_r3_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_42_03_r3_mure",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 3,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_42_03_r3_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 3,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_42_05_r3_mure",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 3,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_42_05_r3_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_42_05_r3_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_43_01_r3_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_43_01_r3_mure",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 3,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_43_01_r3_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 1,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_43_03_r3_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_43_03_r3_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_43_03_r3_mure",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 3,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_42_05_r3_mure",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 3,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_42_05_r3_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_42_05_r3_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 5,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_42_01_r3_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_42_01_r3_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_42_01_r3_mure",
+    "model": "fcnn-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 3,
+    "method": "mure",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_43_03_r3_mure",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 3,
+    "method": "mure",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_43_03_r3_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_43_03_r3_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 43,
+    "pct": 3,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 3
+  },
+  {
+    "key": "fcnn-mnist_43_05_r3_vanilla",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 1
+  },
+  {
+    "key": "fcnn-mnist_43_05_r3_mure",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 3,
+    "method": "mure",
+    "position": 2
+  },
+  {
+    "key": "fcnn-mnist_43_05_r3_adaptive",
+    "model": "fcnn-mnist",
+    "seed": 43,
+    "pct": 5,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 3
+  },
+  {
+    "key": "lenet5-mnist_42_01_r3_adaptive",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 3,
+    "method": "adaptive",
+    "position": 1
+  },
+  {
+    "key": "lenet5-mnist_42_01_r3_vanilla",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 3,
+    "method": "vanilla",
+    "position": 2
+  },
+  {
+    "key": "lenet5-mnist_42_01_r3_mure",
+    "model": "lenet5-mnist",
+    "seed": 42,
+    "pct": 1,
+    "repeat": 3,
+    "method": "mure",
+    "position": 3
+  }
+]

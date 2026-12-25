@@ -1,0 +1,7 @@
+boundary,mutants,repeat,automatic_route,full_seconds,cache_seconds,full_minus_cache_seconds,class_prediction_comparisons,class_mismatches,scores_and_killed_ids_match
+0,72,1,full,17.812915,17.356131,0.45678399999999897,720000,0,True
+0,72,2,full,17.843872,17.612505,0.23136700000000232,720000,0,True
+0,72,3,full,17.593343,17.398957,0.1943860000000015,720000,0,True
+2,44,1,cache,10.643201,9.867878,0.7753230000000002,440000,0,True
+2,44,2,cache,10.939519,9.961994,0.977525,440000,0,True
+2,44,3,cache,10.76849,10.179573,0.5889170000000004,440000,0,True
