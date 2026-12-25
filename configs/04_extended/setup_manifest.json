@@ -7,8 +7,8 @@
     "sha256": "a8f3bc0b532cc4c72555ebcbc4d54a1f17d19bf40d4d0eb2e8bed492e3888839"
   },
   "adaptive_memo_source": {
-    "sha256": "2fe82bc64ece2f2ff6fcb8839b59cd471fe6c49230f655dacf45e4cb468479bc",
-    "bytes": 10789
+    "sha256": "d250c607dd9e06b4bf7774698619b614b4b330041e975ca975da975b50a46c9e",
+    "bytes": 10247
   },
   "inputs": [
     {
@@ -204,7 +204,7 @@
     "sources/adaptive/mg/mutant_generator.py": "0ecc787efb1300455f14f59466da74f1cbf7e16c78c49fb5ba85e8ea743a7b2b",
     "sources/adaptive/mg/util.py": "92ff1d2a14ac70d689871cca2564879836058ee660bb218f26f1213eebc52015",
     "sources/adaptive/mt/mutation_testing.py": "a8597aa6fc8d31f0d915a5a79d69c46219e22d2ac7578488d127affff6da75c6",
-    "sources/adaptive/mt/memo/memoized_mutation_testing.py": "2fe82bc64ece2f2ff6fcb8839b59cd471fe6c49230f655dacf45e4cb468479bc",
+    "sources/adaptive/mt/memo/memoized_mutation_testing.py": "d250c607dd9e06b4bf7774698619b614b4b330041e975ca975da975b50a46c9e",
     "sources/adaptive/mt/vanilla/vanilla_mutation_testing.py": "a131c64b1471d4f998e3bcfb9600e5b92f81d8fb79f712a263db8403e0fdaaeb",
     "sources/original/main.py": "bbf8dcb7752c2e1eed429d61294141c974e734c3583e3eaf40991dabc1bbc81a",
     "sources/original/mg/ho_mutant_generation.py": "6904b73ab0a9459e5a22f1051f3141df55ec7cb6d71d0ed089a47035b6a13f81",
