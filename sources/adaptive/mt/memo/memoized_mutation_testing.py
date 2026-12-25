@@ -108,7 +108,6 @@ class MemoizedMutationTester(MutationTester):
                 use_cache = self._should_use_cache(deps, len(mutant_ids))
                 cache_setup_seconds = 0.0
                 if use_cache:
-                #计时开始
                     cache_start = time.perf_counter()
 
                     activation_model = self._instrument_original_model(deps)
@@ -117,17 +116,12 @@ class MemoizedMutationTester(MutationTester):
                         self._layer_outputs = {deps[i]: outputs[i] for i in range(len(deps))}
                     else:
                         self._layer_outputs = {deps[0]: outputs}
-                    #计时结束,计算建立缓存的时间
                     cache_setup_seconds = time.perf_counter() - cache_start
-                #写到日志里
                 print(
-                    #缓存边界，这组变异体数量
                     f"boundary={deps}, mutants={len(mutant_ids)},"
-                    #缓存耗时
                     f"cache_setup_seconds={cache_setup_seconds:.6f}",
                     flush=True,
                 )
-                #建立好的缓存跑一组变异体要多久，开始计时
                 cache_run_start = time.perf_counter()
 
                 for mutant_id in mutant_ids:
@@ -140,10 +134,7 @@ class MemoizedMutationTester(MutationTester):
                     self._test_mutant(mutant_id, mutant)
                     progress_bar.update(1)
 
-                #整组跑完，结束，开始算时间
-                #整组时间
                 cache_run_seconds = time.perf_counter() - cache_run_start
-                #总耗时=建立缓存时间+测试整组时间
                 cache_total_seconds = cache_setup_seconds + cache_run_seconds
 
                 print(
@@ -222,7 +213,6 @@ class MemoizedMutationTester(MutationTester):
         return cache_work < full_work
 
     def _test_mutant(self, mutation_uid, mutant):
-        #有缓存，从缓存位置开始跑；没缓存，从原始图片开始跑
         if self._layer_outputs is None:
             mutant_predictions = mutant.predict(self._test_inputs, verbose=0)
         else:
