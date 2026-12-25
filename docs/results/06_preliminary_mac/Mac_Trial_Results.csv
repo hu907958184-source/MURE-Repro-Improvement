@@ -1,0 +1,4 @@
+machine,model,seed,generation,mutation_ratio,method,repeat,mutants,tested,dm_score,classic_score,total_seconds,group_0_mutants,group_0_route,group_0_setup_seconds,group_0_total_seconds,group_1_mutants,group_1_route,group_1_setup_seconds,group_1_total_seconds
+Mac,fcnn-mnist,42,0,0.05,vanilla,107,160,160,0.980625,1.0,26.204899625037797,158,full,0,25.346838,2,full,0,0.332016
+Mac,fcnn-mnist,42,0,0.05,adaptive_mure,107,160,160,0.980625,1.0,26.303205082949717,158,full,0.000000,25.300993,2,cached,0.134795,0.440247
+Mac,fcnn-mnist,42,0,0.05,all_cache_mure,108,160,160,0.980625,1.0,27.163892875018064,158,cached,0.122398,26.201616,2,cached,0.133261,0.439762
